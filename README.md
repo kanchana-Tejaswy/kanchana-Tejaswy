@@ -6,7 +6,7 @@
   </a>
 
   <p>
-    <strong>Computer Science Engineering Undergraduate · ACE Engineering College, Hyderabad</strong><br />
+    <strong>Computer Science Engineering Undergraduate · ACE Engineering College,     Hyderabad</strong><br />
     Building autonomous RPA workflows, scalable full-stack web applications, and practical AI systems.
   </p>
 
